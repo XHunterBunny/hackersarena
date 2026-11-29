@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Hackers Arena — Open Cybersec + AI Blog</title>
+    <link>https://hackersarena.space/</link>
+    <description>News, bug-bounty writeups, study material, and hands-on teaching — written by the community, free for everyone.</description>
+    <language>en-us</language>
+    <item>
+      <title>Claude Mythos in Cybersecurity &amp; Pentesting: Project Glasswing to Automated Chains</title>
+      <link>https://hackersarena.space/#/post/claude-mythos-cybersecurity-pentest</link>
+      <description>How Anthropic’s Mythos-class models transformed zero-day discovery, stripped-binary reversing, and gated AppSec workflows.</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>2026 Local AI Hardware: NVIDIA RTX PRO 6000 &amp; DGX Spark vs AMD Strix Halo &amp; Mac Ultra</title>
+      <link>https://hackersarena.space/#/post/local-ai-hardware-2026-gpu-spark-amd-mac</link>
+      <description>VRAM vs bandwidth vs unified memory across Blackwell GPUs, DGX Spark, AMD R9700 / Strix Halo, and Mac Ultra.</description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>PHP Web Shell Bugs: How One Upload Bypass Becomes Full Server Takeover</title>
+      <link>https://hackersarena.space/#/post/php-webshell-bug-and-impact</link>
+      <description>Anatomy of a PHP shell RCE flaw — extension &amp; MIME bypasses, real-world blast radius, safe PoCs, and detection.</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Pre-auth RCE in Edge VPN Appliances Exploited in the Wild</title>
+      <link>https://hackersarena.space/#/post/cve-2026-edge-vpn</link>
+      <description>CISA adds the flaw to KEV as mass scanning begins. Patch now.</description>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Burp Suite Tutorial: From Zero to Your First Bug</title>
+      <link>https://hackersarena.space/#/post/burp-suite-tutorial</link>
+      <description>Proxy setup, Repeater, Intruder, and the workflow real hunters use every day.</description>
+      <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>IDOR in Invoice API Leaked 2.1M Customer Records</title>
+      <link>https://hackersarena.space/#/post/idor-invoice-takeover</link>
+      <description>A sequential ID, a missing ownership check, and a $7,500 payout.</description>
+      <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Indirect Prompt Injection Is Hijacking AI Agents</title>
+      <link>https://hackersarena.space/#/post/prompt-injection-agents</link>
+      <description>How poisoned web pages turn tool-using LLM agents into data exfiltration pipes.</description>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SSRF to AWS Keys via a PDF Renderer</title>
+      <link>https://hackersarena.space/#/post/ssrf-cloud-metadata</link>
+      <description>An HTML-to-PDF feature fetched 169.254.169.254 for us. Here is the chain.</description>
+      <pubDate>Sat, 19 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

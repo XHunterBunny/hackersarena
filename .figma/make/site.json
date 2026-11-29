@@ -1,0 +1,15 @@
+{
+  "title": "Hackers Arena — Open Cybersec + AI Blog & Academy",
+  "description": "News, bug-bounty writeups, interactive cybersecurity & networking academy, and community tutorials — free and open for everyone.",
+  "language": "en",
+  "robots": {
+    "index": true
+  },
+  "icons": {
+    "icon": "/favicon.png?v=2"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
